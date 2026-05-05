@@ -1,0 +1,37 @@
+[workspace]
+members = ["."]
+
+[workspace.package]
+edition = "2024"
+license = "CC0-1.0"
+publish = false
+repository = "https://github.com/Musanif-E-Rekhta/merk-ingest"
+version = "0.1.0"
+
+[workspace.dependencies]
+async-trait = { version = "0.1" }
+chrono = { version = "0.4", features = ["serde"] }
+merk-blob-store = { path = "../merk-blob-store" }
+merk-events = { path = "../merk-events" }
+serde = { version = "1", features = ["derive"] }
+thiserror = { version = "2" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+tracing = { version = "0.1" }
+
+[package]
+edition.workspace = true
+license.workspace = true
+name = "merk-ingest"
+publish.workspace = true
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+chrono.workspace = true
+merk-blob-store.workspace = true
+merk-events.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
